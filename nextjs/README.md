@@ -21,9 +21,9 @@ To get started with this project, follow these steps:
     Create a `.env.local` file in the root of your project and add the following variables. You will need to obtain `NEXT_PUBLIC_INITDAI_PUBLIC_ACCESS_TOKEN` from your initd.ai dashboard.
 
     ```
-    NEXT_PUBLIC_INITDAI_GUEST_SESSION_URL=https://j74oaemotd.execute-api.ap-southeast-1.amazonaws.com/prod/webapp
-    NEXT_PUBLIC_INITDAI_HTTP_URL=https://b4c12rdlz8.execute-api.ap-southeast-1.amazonaws.com/prod
-    NEXT_PUBLIC_INITDAI_WS_URL=wss://84xkhsyda9.execute-api.ap-southeast-1.amazonaws.com/prod
+    NEXT_PUBLIC_INITDAI_GUEST_SESSION_URL=https://webapp-api.initd.ai/prod/webapp
+    NEXT_PUBLIC_INITDAI_HTTP_URL=https://dashboard-api.initd.ai/prod
+    NEXT_PUBLIC_INITDAI_WS_URL=wss://webapp-ws.initd.ai/prod
     NEXT_PUBLIC_INITDAI_PUBLIC_ACCESS_TOKEN=YOUR_PUBLIC_ACCESS_TOKEN
     ```
 
